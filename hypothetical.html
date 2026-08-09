@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <title>Hypothetically — Aljawhara</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="hypothetical">
+  <div class="page-transition"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="smoke one"></div>
+  <div class="smoke two"></div>
+  <div class="toast"></div>
+  <nav>
+    <div class="shell nav-inner">
+      <a class="brand magnetic" href="index.html">A / J</a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">01 intro</a>
+        <a class="nav-link" href="why-you.html">02 why you</a>
+        <a class="nav-link active" href="hypothetical.html">03 hypothetically</a>
+        <a class="nav-link" href="contract.html">04 terms</a>
+        <a class="nav-link" href="question.html">05 the question</a>
+        <button class="sound-toggle">sound off</button>
+        <a class="nav-link mobile-nav" href="contract.html">next →</a>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section class="section shell">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker">Exhibit 03</div>
+          <h2>Us,<br>hypothetically.</h2>
+        </div>
+        <p class="section-note">Select a scenario. The laboratory is biased, the methodology is questionable, and the results are somehow still convincing.</p>
+      </div>
+      <div class="scenario-layout">
+        <div class="scenario-list reveal">
+          <button class="scenario-card active" data-scenario="drive"><span>Late-night drive</span><span>00:47</span></button>
+          <button class="scenario-card" data-scenario="coffee"><span>Coffee at 1 AM</span><span>01:13</span></button>
+          <button class="scenario-card" data-scenario="trip"><span>Saudi ↔ UAE escape</span><span>classified</span></button>
+          <button class="scenario-card" data-scenario="studio"><span>Tattoo / piercing studio</span><span>pain: debated</span></button>
+          <button class="scenario-card" data-scenario="aux"><span>The AUX dispute</span><span>high risk</span></button>
+          <button class="scenario-card" data-scenario="dinner"><span>Overdressed dinner</span><span>12 min serious</span></button>
+          <button class="scenario-card" data-scenario="nothing"><span>Doing absolutely nothing</span><span>underrated</span></button>
+        </div>
+        <div class="simulator reveal">
+          <div class="sim-code">relationship simulator / unstable build</div>
+          <h3 id="scenarioTitle">Late-night drive</h3>
+          <p class="sim-copy" id="scenarioCopy">Windows cracked, city lights doing most of the talking, and an argument over who actually has better music taste.</p>
+          <div class="meter-group">
+            <div>
+              <div class="meter-head"><span>probability I annoy you</span><span id="annoyValue">91%</span></div>
+              <div class="meter"><span id="annoyBar" style="width:91%"></span></div>
+            </div>
+            <div>
+              <div class="meter-head"><span>probability I still care</span><span id="careValue">100%</span></div>
+              <div class="meter"><span id="careBar" style="width:100%"></span></div>
+            </div>
+          </div>
+          <div class="random-row">
+            <button class="btn primary magnetic" id="randomScenario">randomize</button>
+            <button class="btn magnetic" id="chaosButton">recalculate chaos</button>
+          </div>
+        </div>
+      </div>
+      <div class="cta-row reveal" style="margin-top:52px">
+        <a class="btn wine magnetic" href="contract.html">review the terms</a>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

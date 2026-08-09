@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <title>Aljawhara — An Official Proposal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="page-transition"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="smoke one"></div>
+  <div class="smoke two"></div>
+  <div class="chrome-orb"></div>
+  <div class="toast"></div>
+  <nav>
+    <div class="shell nav-inner">
+      <a class="brand magnetic active" href="index.html">A / J</a>
+      <div class="nav-links">
+        <a class="nav-link active" href="index.html">01 intro</a>
+        <a class="nav-link" href="why-you.html">02 why you</a>
+        <a class="nav-link" href="hypothetical.html">03 hypothetically</a>
+        <a class="nav-link" href="contract.html">04 terms</a>
+        <a class="nav-link" href="question.html">05 the question</a>
+        <button class="sound-toggle">sound off</button>
+        <a class="nav-link mobile-nav" href="why-you.html">next →</a>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section class="hero shell">
+      <div class="hero-content">
+        <div class="eyebrow reveal">private file • subject 01 • not subtle</div>
+        <div class="name-wrap reveal">
+          <h1 class="name-en">Aljawhara</h1>
+          <div class="name-ar" dir="rtl">الجوهرة</div>
+        </div>
+        <div class="hero-line"></div>
+        <p class="hero-copy reveal">I could have just asked you normally. Unfortunately, that sounded painfully ordinary.</p>
+        <div class="cta-row reveal">
+          <a class="btn primary magnetic" href="why-you.html">enter the proposal</a>
+          <button class="btn magnetic" id="tinyConfession">one tiny spoiler</button>
+        </div>
+      </div>
+      <div class="scroll-hint">five pages • one question</div>
+    </section>
+    <div class="ticker">
+      <div class="ticker-track">INK • SILVER • SMOKE • LATE NIGHTS • KSA ↔ UAE • BAD IDEAS • GOOD COMPANY • INK • SILVER • SMOKE • LATE NIGHTS • KSA ↔ UAE • BAD IDEAS • GOOD COMPANY • </div>
+    </div>
+    <section class="section shell">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker">Project: Aljawhara</div>
+          <h2>Excessively serious.<br>Emotionally biased.</h2>
+        </div>
+        <p class="section-note">Every page is interactive. No boring slideshow, no generic heart explosion, no copy-paste confession. You have to actually get through the evidence.</p>
+      </div>
+      <div class="reason-grid">
+        <div class="reason-card reveal" data-index="A">
+          <h3>Intent</h3>
+          <p>Investigate a suspiciously specific crush with unreasonable production value.</p>
+          <div class="reason-secret">Finding: this is absolutely about you.</div>
+        </div>
+        <div class="reason-card reveal" data-index="B">
+          <h3>Method</h3>
+          <p>Five pages, increasingly less subtle.</p>
+          <div class="reason-secret">Finding: subtlety was abandoned early.</div>
+        </div>
+        <div class="reason-card reveal" data-index="C">
+          <h3>Risk</h3>
+          <p>Potential embarrassment. Worth it.</p>
+          <div class="reason-secret">Finding: still worth it.</div>
+        </div>
+        <div class="reason-card reveal" data-index="D">
+          <h3>Desired outcome</h3>
+          <p>Classified until page five.</p>
+          <div class="reason-secret">You already know what I’m going to ask.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    document.querySelector('#tinyConfession').addEventListener('click', () => {
+      const t = document.querySelector('.toast')
+      t.textContent = 'spoiler: I like you. a lot.'
+      t.classList.add('show')
+      setTimeout(() => t.classList.remove('show'), 2200)
+    })
+  </script>
+</body>
+</html>
